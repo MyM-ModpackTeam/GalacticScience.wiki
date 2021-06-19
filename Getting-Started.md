@@ -44,4 +44,3 @@ Per the Ex Nihilo Wiki:
 * If a Squid falls in it, it will become a Ghast
 * If a Villager Priest  falls in it, it will become a Witch
 * If a Villager falls in it, it will become a Zombie Villager
-* Win
